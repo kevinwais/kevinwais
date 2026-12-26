@@ -1,4 +1,4 @@
-# kevinwais
+[![kevinwais · 戴耳机的小熊在写代码，点击试玩随便吃点 / Try Dinner Duo](./kevinwais-banner.png)](https://kevinwais.github.io/)
 
 **[🍜 试试「随便吃点」](https://kevinwais.github.io/?lang=zh) · [Try Dinner Duo](https://kevinwais.github.io/?lang=en)**
 
